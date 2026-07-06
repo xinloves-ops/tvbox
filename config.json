@@ -2,10 +2,13 @@
   "spider": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/jar/spider.jar;md5;4d5396e138c2da61c1a846575586b972",
   "wallpaper": "https://jianbian.chuqiuyu.workers.dev",
   "lives": [
-    {"name": "电视直播", "type": 0, "url": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/tvlive.txt", "playerType": 1, "ua": "okhttp/3.8.1"},
-    {"name": "IPV6直播", "type": 0, "url": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/tvboxtv.txt", "playerType": 1, "ua": "okhttp/3.8.1"},
-    {"name": "虎牙一起看", "type": 0, "url": "https://sub.ottiptv.cc/huyayqk.m3u", "playerType": 2, "timeout": 10, "ua": "okHttp/Mod-1.5.0.0"},
-    {"name": "斗鱼一起看", "type": 0, "url": "https://sub.ottiptv.cc/douyuyqk.m3u", "playerType": 2, "timeout": 10, "ua": "okHttp/Mod-1.5.0.0"}
+    {"name": "📺 央视卫视(聚合)", "type": 0, "url": "https://tv.iill.top/m3u/Gather", "playerType": 1, "epg": "https://epg.112114.xyz/pp.xml", "logo": "https://epg.112114.xyz/logo/{name}.png"},
+    {"name": "📡 范明明IPV6", "type": 0, "url": "https://live.fanmingming.cn/tv/m3u/ipv6.m3u", "playerType": 1, "epg": "https://live.fanmingming.cn/e.xml", "logo": "https://live.fanmingming.cn/logo/{name}.png"},
+    {"name": "📡 vbskycn(IPV4)", "type": 0, "url": "https://live.zbds.top/tv/iptv4.m3u", "playerType": 1, "epg": "https://epg.112114.xyz/pp.xml", "logo": "https://live.fanmingming.cn/logo/{name}.png"},
+    {"name": "🔄 Guovin(每日更新)", "type": 0, "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/ipv4/result.m3u", "playerType": 1},
+    {"name": "📡 YueChan精选", "type": 0, "url": "https://cdn.jsdelivr.net/gh/YueChan/Live@main/IPTV.m3u", "playerType": 1},
+    {"name": "🐯 虎牙一起看", "type": 0, "url": "https://sub.ottiptv.cc/huyayqk.m3u", "playerType": 2, "timeout": 10, "ua": "okHttp/Mod-1.5.0.0"},
+    {"name": "🐟 斗鱼一起看", "type": 0, "url": "https://sub.ottiptv.cc/douyuyqk.m3u", "playerType": 2, "timeout": 10, "ua": "okHttp/Mod-1.5.0.0"}
   ],
   "sites": [
     {"key": "量子", "name": "量子资源┃点播", "type": 1, "api": "https://cj.lziapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1},
